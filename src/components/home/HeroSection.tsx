@@ -124,11 +124,12 @@ export default function HeroSection() {
           </div>
 
           {/* Main title */}
-          <h1 className="mb-3">
+          {/* Brand wordmark, not a heading: the page's single H1 is in the casinos section below. */}
+          <div className="mb-3" aria-label="BonusCout">
             <span className="block text-5xl sm:text-7xl md:text-8xl font-black tracking-tight text-white leading-none">
               BONU<span className="text-[#F5A623]">$</span>COUT
             </span>
-          </h1>
+          </div>
 
           {/* Subtitle */}
           <p className="text-[11px] sm:text-xs uppercase tracking-[0.25em] text-gray-500 mb-6 max-w-lg">

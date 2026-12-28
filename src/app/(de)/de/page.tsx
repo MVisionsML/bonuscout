@@ -4,7 +4,7 @@ import { Metadata } from 'next'
 import { alternatesFor } from '@/lib/i18n'
 
 export const metadata: Metadata = {
-  title: 'Beste Casino Boni 2026 — Aus veröffentlichten Anbieterbedingungen',
+  title: 'Casino Boni & Casino Bewertungen 2026 im Vergleich',
   description: 'Die besten Casino Boni 2026 aus den veröffentlichten Bonusbedingungen der Anbieter zusammengestellt. Bonus ohne Einzahlung, Freispiele, niedrigste Umsatzbedingungen und Willkommensboni verglichen.',
   alternates: alternatesFor('/de'),
 }
