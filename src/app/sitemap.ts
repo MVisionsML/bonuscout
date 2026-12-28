@@ -160,5 +160,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }))
 
-  return [...enPages, ...dePages, ...enReviews, ...deReviews, ...articles, ...news]
+  // Some reviews resolve to an /articles/<slug> URL that the article scan also
+  // finds; list every URL once (first occurrence wins).
+  const seen = new Set<string>()
+  return [...enPages, ...dePages, ...enReviews, ...deReviews, ...articles, ...news].filter(e => {
+    if (seen.has(e.url)) return false
+    seen.add(e.url)
+    return true
+  })
 }

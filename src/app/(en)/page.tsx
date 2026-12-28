@@ -7,7 +7,7 @@ import HeroSection from '@/components/home/HeroSection'
 import { alternatesFor } from '@/lib/i18n'
 
 export const metadata: Metadata = {
-  title: 'Best Online Casino Bonuses 2026 | Trusted Casino Reviews',
+  title: 'Online Casino Bonuses 2026: Terms & Wagering | BonusCout',
   description: 'Compare trusted online casinos, welcome bonuses, free spins and no deposit offers. Expert reviews, safety checks and updated casino promotions 2026.',
   alternates: alternatesFor('/'),
 }
